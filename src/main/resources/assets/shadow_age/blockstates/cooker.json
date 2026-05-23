@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "shadow_age:block/cooker",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "shadow_age:block/cooker"
+    },
+    "facing=south": {
+      "model": "shadow_age:block/cooker",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "shadow_age:block/cooker",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "values": [
+    "shadow_age:shadow_residue_ore",
+    "shadow_age:deepslate_shadow_residue_ore",
+    "shadow_age:shadow_polymer_ore",
+    "shadow_age:deepslate_shadow_polymer_ore",
+    "shadow_age:titan_ore",
+    "shadow_age:deepslate_titan_ore",
+    "shadow_age:ruby_ore",
+    "shadow_age:deepslate_ruby_ore",
+    "shadow_age:radium_ore",
+    "shadow_age:deepslate_radium_ore",
+    "shadow_age:cooker",
+    "shadow_age:table",
+    "shadow_age:computer",
+    "shadow_age:cash_register",
+    "shadow_age:broken_radio"
+  ]
+}

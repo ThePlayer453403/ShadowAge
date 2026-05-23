@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow_age",
+  "version": "${version}",
+  "name": "ShadowAge",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/shadow_age/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.tp4.shadow_age.client.ShadowAgeDataGenerator"
+    ],
+    "client": [
+      "com.tp4.shadow_age.client.ShadowAgeClient"
+    ],
+    "main": [
+      "com.tp4.shadow_age.ShadowAge"
+    ]
+  },
+  "mixins": [
+    "shadow_age.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

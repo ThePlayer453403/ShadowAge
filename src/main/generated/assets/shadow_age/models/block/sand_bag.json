@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "shadow_age:block/sand_bag_bottom",
+    "side": "shadow_age:block/sand_bag_side",
+    "top": "shadow_age:block/sand_bag_top"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "shadow_age:block/broken_radio",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "shadow_age:block/broken_radio"
+    },
+    "facing=south": {
+      "model": "shadow_age:block/broken_radio",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "shadow_age:block/broken_radio",
+      "y": 270
+    }
+  }
+}

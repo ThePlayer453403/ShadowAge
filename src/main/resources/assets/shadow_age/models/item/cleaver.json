@@ -1,0 +1,74 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"textures": {
+		"0": "shadow_age:item/weapon/knife",
+		"particle": "shadow_age:item/weapon/knife"
+	},
+	"elements": [
+		{
+			"from": [7.5, 0, 7.5],
+			"to": [9, 6, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 0, 7]},
+			"faces": {
+				"north": {"uv": [6, 0, 8, 6], "texture": "#0"},
+				"east": {"uv": [6, 0, 7, 6], "texture": "#0"},
+				"south": {"uv": [6, 0, 8, 6], "texture": "#0"},
+				"west": {"uv": [6, 0, 7, 6], "texture": "#0"},
+				"up": {"uv": [6, 0, 8, 1], "texture": "#0"},
+				"down": {"uv": [6, 0, 8, 1], "texture": "#0"}
+			}
+		},
+		{
+			"from": [4.25, 6, 7.75],
+			"to": [9, 15, 8.25],
+			"rotation": {"angle": 0, "axis": "y", "origin": [5.25, 6, 7]},
+			"faces": {
+				"north": {"uv": [6, 0, 0, 11], "texture": "#0"},
+				"east": {"uv": [5, 0, 6, 11], "texture": "#0"},
+				"south": {"uv": [0, 0, 6, 11], "texture": "#0"},
+				"west": {"uv": [0, 0, 1, 11], "texture": "#0"},
+				"up": {"uv": [0, 0, 6, 1], "texture": "#0"},
+				"down": {"uv": [0, 10, 6, 11], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [20, -90, 0],
+			"translation": [0, 3, 3]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [20, 90, 0],
+			"translation": [0, 3, 3]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, -90, 15],
+			"translation": [0.75, 5, 1]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, 90, -15],
+			"translation": [0.75, 5, 1]
+		},
+		"ground": {
+			"rotation": [0, 0, 45],
+			"translation": [0, 2, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"gui": {
+			"rotation": [0, -180, 40],
+			"translation": [-0.5, 0, 0],
+			"scale": [0.8, 0.8, 0.8]
+		},
+		"head": {
+			"translation": [0, 5, 0]
+		},
+		"fixed": {
+			"rotation": [0, 0, 40],
+			"translation": [0.75, 0, 0]
+		},
+		"on_shelf": {
+			"rotation": [0, -180, 40]
+		}
+	}
+}
